@@ -1,7 +1,7 @@
 {
   "version": "26.3-26.63",
-  "commit": "36fec42f60f9daaedabc328095335dc168aee69f",
-  "updated": "2026-11-21",
+  "commit": "a49be4bee2113e4cf812de3117c61bc3e9d06d3f",
+  "updated": "2026-11-23",
   "categories": [
     {
       "id": "entities",
@@ -105,7 +105,7 @@
             {
               "number": 3069,
               "title": "Trident Drowned Only Attack in Melee Range",
-              "state": "open"
+              "state": "closed"
             },
             {
               "number": 2162,
