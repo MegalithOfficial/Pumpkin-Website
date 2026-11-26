@@ -1,7 +1,7 @@
 {
   "version": "26.3-26.63",
-  "commit": "cfc4bffd252cca614e5189066c4b290abb2ff9d1",
-  "updated": "2026-11-24",
+  "commit": "bb43ab090485c17b29b11f02dfbfdc563a6358b7",
+  "updated": "2026-11-26",
   "categories": [
     {
       "id": "entities",
@@ -6858,7 +6858,8 @@
           "name": "/perf",
           "group": "Vanilla",
           "status": "planned",
-          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
+          "source": "crates/pumpkin-core/src/command/commands/perf.rs",
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
           "review": {
             "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
