@@ -1,6 +1,6 @@
 {
   "version": "26.3-26.63",
-  "commit": "bb43ab090485c17b29b11f02dfbfdc563a6358b7",
+  "commit": "9b4c00eab828504d73d3da4e449a0669e13a242b",
   "updated": "2026-11-26",
   "categories": [
     {
@@ -512,7 +512,7 @@
             {
               "number": 3114,
               "title": "Sulfur Cube mobs do not have AI",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
