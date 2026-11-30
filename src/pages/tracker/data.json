@@ -1,7 +1,7 @@
 {
   "version": "26.3-26.63",
-  "commit": "80e5c0bdfa2f36ee96263a339459918af0d61f9e",
-  "updated": "2026-11-29",
+  "commit": "5bc73fbba8a9ea7784c0d9e5636308c1ec4a2b2b",
+  "updated": "2026-11-30",
   "categories": [
     {
       "id": "entities",
@@ -940,7 +940,6 @@
           "name": "Happy Ghast",
           "group": "Passive",
           "status": "partial",
-          "source": "crates/pumpkin-core/src/entity/passive/happy_ghast.rs",
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "e0cb7c01fbab5892d9dbbed0ef574c59c977d07f",
