@@ -1,7 +1,7 @@
 {
   "version": "26.3-26.63",
-  "commit": "5bc73fbba8a9ea7784c0d9e5636308c1ec4a2b2b",
-  "updated": "2026-11-30",
+  "commit": "09083b2fc0ab58826327876a5b9a62224497d44b",
+  "updated": "2026-12-02",
   "categories": [
     {
       "id": "entities",
@@ -110,7 +110,7 @@
             {
               "number": 2162,
               "title": "Drowned Zombie burn in water when jumping",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
@@ -927,7 +927,6 @@
           "name": "Goat",
           "group": "Passive",
           "status": "partial",
-          "source": "crates/pumpkin-core/src/entity/passive/goat.rs",
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "e0cb7c01fbab5892d9dbbed0ef574c59c977d07f",
@@ -1038,7 +1037,6 @@
           "name": "Nautilus",
           "group": "Passive",
           "status": "partial",
-          "source": "crates/pumpkin-core/src/entity/passive/nautilus.rs",
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
           "review": {
             "commit": "e0cb7c01fbab5892d9dbbed0ef574c59c977d07f",
@@ -5937,14 +5935,6 @@
           "group": "Placeables",
           "status": "done",
           "source": "crates/pumpkin-core/src/item/items/minecart.rs",
-          "ids": [
-            "minecraft:minecart",
-            "minecraft:tnt_minecart",
-            "minecraft:chest_minecart",
-            "minecraft:hopper_minecart",
-            "minecraft:furnace_minecart",
-            "minecraft:command_block_minecart"
-          ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
           "review": {
             "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
