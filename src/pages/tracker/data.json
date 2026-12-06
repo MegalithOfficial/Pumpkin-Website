@@ -1,7 +1,7 @@
 {
   "version": "26.3-26.63",
-  "commit": "07eb55c05eb492e216aeea765f2c6fd432992a6f",
-  "updated": "2026-12-05",
+  "commit": "62916a138e8d278d110d65410e736facd26f1016",
+  "updated": "2026-12-06",
   "categories": [
     {
       "id": "entities",
@@ -20,7 +20,7 @@
             {
               "number": 1960,
               "title": "Blazes can't fly",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
