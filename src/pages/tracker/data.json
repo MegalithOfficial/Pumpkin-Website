@@ -1,14 +1,14 @@
 {
-  "version": "26.3-26.63",
-  "commit": "64eed118ff91d30ec0cb264e8f39eed68a8ded7d",
-  "updated": "2026-12-08",
+  "version": "26.3-26.70",
+  "commit": "c97a57b13c47583ffe2a14138a16aab2babd1b4a",
+  "updated": "2026-12-09",
   "categories": [
     {
       "id": "entities",
       "label": "Entities",
       "unit": "entities",
       "tracking": 3468,
-      "description": "All 160 entity types in the 26.3-26.63 registry, with source reviews where available. Registry presence alone does not establish behaviour parity.",
+      "description": "All 160 entity types in the 26.3-26.70 registry, with source reviews where available. Registry presence alone does not establish behaviour parity.",
       "entries": [
         {
           "id": "blaze",
