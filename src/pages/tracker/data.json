@@ -1,14 +1,14 @@
 {
-  "version": "26.3-26.70",
-  "commit": "e908d6fa759aa9dfe9ef40b2917a9104a4c92c80",
-  "updated": "2026-12-10",
+  "version": "26.4-26.70",
+  "commit": "593f95d718f3b36c0bf60f068bcb870b182bcd22",
+  "updated": "2026-12-11",
   "categories": [
     {
       "id": "entities",
       "label": "Entities",
       "unit": "entities",
       "tracking": 3468,
-      "description": "All 160 entity types in the 26.3-26.70 registry, with source reviews where available. Registry presence alone does not establish behaviour parity.",
+      "description": "All 162 entity types in the 26.4-26.70 registry, with source reviews where available. Registry presence alone does not establish behaviour parity.",
       "entries": [
         {
           "id": "blaze",
@@ -143,7 +143,7 @@
             {
               "number": 2872,
               "title": "Enderman floating and walking in mid-air",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
@@ -340,7 +340,7 @@
             {
               "number": 3376,
               "title": "Mobs do not aggro on player, and only sometimes do when attacked with weapon",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
@@ -617,7 +617,7 @@
             {
               "number": 1336,
               "title": "Zombie path block detection broken",
-              "state": "open"
+              "state": "closed"
             }
           ],
           "note": "The reviewed source has changed. The previous assessment needs a new review.",
@@ -2304,6 +2304,22 @@
           }
         },
         {
+          "id": "frostbite",
+          "name": "Frostbite",
+          "group": "Misc",
+          "status": "partial",
+          "source": "crates/pumpkin-core/src/entity/mob/zombie/frostbite.rs",
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
+        },
+        {
+          "id": "ice_ball",
+          "name": "Ice Ball",
+          "group": "Misc",
+          "status": "partial",
+          "source": "crates/pumpkin-core/src/entity/projectile/ice_ball.rs",
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
+        },
+        {
           "id": "item",
           "name": "Item",
           "group": "Misc",
@@ -2523,6 +2539,7 @@
           "status": "done",
           "source": "crates/pumpkin-core/src/block/blocks/amethyst.rs",
           "ids": [
+            "minecraft:amethyst_block",
             "minecraft:budding_amethyst"
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
@@ -2852,19 +2869,6 @@
             "minecraft:dried_ghast"
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
-        },
-        {
-          "id": "dripstone",
-          "name": "Dripstone",
-          "group": "Blocks",
-          "status": "done",
-          "source": "crates/pumpkin-core/src/block/blocks/dripstone.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
-          "review": {
-            "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
-            "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
-            "current": false
-          }
         },
         {
           "id": "enchanting_table",
@@ -3763,6 +3767,14 @@
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
             "current": false
           }
+        },
+        {
+          "id": "speleothem",
+          "name": "Speleothem",
+          "group": "Blocks",
+          "status": "partial",
+          "source": "crates/pumpkin-core/src/block/blocks/speleothem.rs",
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
         },
         {
           "id": "sponge",
@@ -6179,6 +6191,17 @@
           }
         },
         {
+          "id": "ice_ball",
+          "name": "Ice Ball",
+          "group": "Utility",
+          "status": "partial",
+          "source": "crates/pumpkin-core/src/item/items/ice_ball.rs",
+          "ids": [
+            "minecraft:ice_ball"
+          ],
+          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot."
+        },
+        {
           "id": "ink_sac",
           "name": "Ink Sac",
           "group": "Utility",
@@ -8210,8 +8233,8 @@
           "name": "Lighting",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-world/src/lighting/engine.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
