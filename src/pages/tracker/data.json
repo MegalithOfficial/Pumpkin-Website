@@ -1,7 +1,7 @@
 {
   "version": "26.4.1-26.70",
-  "commit": "64853977a84f138caa9086e503741522cf3c0ff2",
-  "updated": "2026-12-22",
+  "commit": "782b55bc5813ab2e30797ae3ea71eb0d5b3b8e1c",
+  "updated": "2026-12-23",
   "categories": [
     {
       "id": "entities",
@@ -6238,7 +6238,8 @@
           "status": "done",
           "source": "crates/pumpkin-core/src/item/items/map.rs",
           "ids": [
-            "minecraft:map"
+            "minecraft:map",
+            "minecraft:filled_map"
           ],
           "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
           "review": {
@@ -8227,8 +8228,8 @@
           "name": "World time",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-core/src/world/time.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
@@ -8279,8 +8280,8 @@
           "name": "Scoreboard",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-core/src/world/scoreboard.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
@@ -8292,8 +8293,8 @@
           "name": "Bossbar",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-core/src/world/bossbar.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
@@ -8305,8 +8306,8 @@
           "name": "Entity spawning",
           "group": "Logic & Physics",
           "status": "done",
-          "source": "crates/pumpkin-core/src/world/natural_spawner.rs",
-          "note": "Implementation source found. Behaviour has not been reviewed for this snapshot.",
+          "source": null,
+          "note": "No dedicated implementation source identified. This does not establish that the feature is missing.",
           "review": {
             "commit": "742beaf6f9f84fb99a04402434f6c6feb86667d1",
             "scope": "Previous tracker assessment; not revalidated against the current snapshot.",
